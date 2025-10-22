@@ -1,0 +1,22 @@
+[project]
+name = "mupdf-tool"
+version = "1.0.0"
+description = "A comprehensive PDF processing tool with OCR capabilities"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "PyMuPDF>=1.23.0",
+    "frontend>=0.0.3",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+mupdf-tool = "src.mupdf_tool.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
